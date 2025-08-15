@@ -1,0 +1,54 @@
+.header-container {
+    height: 110px;
+    .row {
+        height: 100%;
+        align-items: center;
+        .recommend-tag-list {
+            font-size: 14px;
+            margin-left: 6%;
+            .recommend-tag-item {
+                min-width: fit-content;
+                margin: 0 8px;
+                padding: 4px;
+                border-radius: 20px;
+                background-color: #e6e6e6;
+
+                &:first-child {
+                    background-color: transparent;
+                }
+                
+                .fa-bolt-lightning {
+                    color: #147ADE;
+                }
+                a {
+                    text-decoration: none;
+                    color: #454545;
+                    font-weight: 500;
+                    padding: 0 5px;
+                }
+            }
+        }
+        .logo-container img{
+            width: 187.6px;
+            height: 42px;
+        }
+    }
+}
+
+@media (min-width: 0) and (max-width: 767px) {
+    .header-container {
+        display: none;
+    }
+}
+
+@media (max-width: 1240px) {
+    .recommend-tag-list {
+        margin: 0 10px;
+        padding: 4px;
+    }
+}
+@media (max-width: 1240px) {
+    .recommend-tag-list {
+       display: none;
+    }
+}
